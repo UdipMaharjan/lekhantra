@@ -21,7 +21,7 @@ def generate_ai_response(prompt: str) -> str:
 
     try:
         response = client.responses.create(
-            model="gpt-4o-mini",
+            model="gpt-6-luna",
             input=prompt
         )
 
